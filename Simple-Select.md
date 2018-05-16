@@ -1,5 +1,3 @@
-# Simple Select
-
 ## List All
 ```
 List<People> lista = new Select(em)
